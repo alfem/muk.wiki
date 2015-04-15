@@ -5,7 +5,7 @@ La idea detrás de este proyecto de Bricolage Informático es hacer un juego mul
 
 Para eso, seguiremos estos pasos:
 
-  * Conseguir un Joypad (un joystick sin palanca), lo más barato posible, pero que tenga al menos 12 botones
+  * Conseguir un Keypad o Joypad (un joystick con botones, sin palanquita), lo más barato posible, pero que tenga al menos 12 botones
   * Machacarlo con delicadeza
   * Extraer y estudiar su simple circuitería
   * Conseguir cuatro cajas (una por jugador) y doce pulsadores resistentes
@@ -16,6 +16,5 @@ Para eso, seguiremos estos pasos:
 
 Y una parte importante:
 
-  * Hacer un juego que use este nuevo TetraMando
-
+  * Hacer un juego que use este nuevo _TetraMando_
 
