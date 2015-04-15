@@ -10,4 +10,4 @@ Puedes descargar las versiones (de prueba) desde [aquí](https://github.com/alfe
 
 (Necesitarás tener instalado Pygame)
 
-![](https://raw.githubusercontent.com/alfem/muk/master/images/pantalla_01b.JPG)
+![](https://raw.githubusercontent.com/alfem/muk/master/images/pantalla_01.JPG)
