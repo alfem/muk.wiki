@@ -1,6 +1,6 @@
 # Todo junto
 	   
-https://raw.githubusercontent.com/alfem/muk/master/photos/50_cable_de_red.JPG
+![](https://raw.githubusercontent.com/alfem/muk/master/photos/50_cable_de_red.JPG)
 
 Para conectar los botones al circuito principal necesitaremos seis hilos por cada mando (dos por botón). 
 
