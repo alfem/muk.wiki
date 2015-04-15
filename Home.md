@@ -3,6 +3,8 @@
     	
 La idea detrás de este proyecto de Bricolage Informático es hacer un juego multijugador, para que cuatro personas compitan con un sólo KeyPad.
 
+![](https://raw.githubusercontent.com/alfem/muk/master/images/pantalla_01.jpg)
+
 Para eso, seguiremos estos pasos:
 
   * Conseguir un Keypad o Joypad (un joystick con botones, sin palanquita), lo más barato posible, pero que tenga al menos 12 botones
