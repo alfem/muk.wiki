@@ -43,6 +43,5 @@ Y lo más importante:
 *     Un destornillador, si no quieres usar el mazo :-D
 
  
-
-	   
+Mira las demás páginas de este wiki donde están las instrucciones detalladas del montaje.
 		
